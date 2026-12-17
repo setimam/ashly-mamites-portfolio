@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ashly Nicle Mamites — BSIT student portfolio featuring UI/UX design, software quality assurance, web projects, and technical documentation.">
+<title>Ashly Nicle Mamites | IT Portfolio</title>
+<style>
+:root{--navy:#14243a;--blue:#3976a8;--ink:#1d2937;--muted:#64748b;--paper:#f4f6f8;--white:#fff;--line:#dce3ea;--pale:#eaf1f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em;color:var(--navy)}.brand span{color:var(--blue)}nav{display:flex;gap:25px;font-size:.9rem;color:#465568}nav a:hover{color:var(--blue)}
+.menu{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 12px}
+.hero{background:linear-gradient(120deg,#14243a 0%,#1e3c5c 65%,#3976a8 100%);color:white;padding:96px 0 88px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 95px rgba(255,255,255,.025)}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:50px;position:relative;z-index:1}
+.kicker,.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.73rem;font-weight:800;color:#7daed6}.hero h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.06;letter-spacing:-.055em;margin:16px 0 20px}.hero h1 span{color:#a9cbea}.hero p{color:#dce8f3;max-width:650px;font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:12px 19px;border-radius:9px;font-weight:700;font-size:.92rem;background:#fff;color:var(--navy)}.btn.outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.hero-note{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);border-radius:18px;padding:26px;backdrop-filter:blur(6px)}.hero-note strong{display:block;font-size:1.2rem;margin-bottom:8px}.hero-note p{font-size:.9rem;margin:0;color:#dce8f3}
+section{padding:76px 0}.section-head{margin-bottom:30px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.04em;color:var(--navy);margin:7px 0}.lead{max-width:720px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:27px}.panel p{color:var(--muted);margin-bottom:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:17px;background:var(--pale);border-radius:12px}.fact b{display:block;color:var(--navy)}.fact span{font-size:.82rem;color:var(--muted)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{background:white;border:1px solid var(--line);padding:22px;border-radius:14px}.skill h3{font-size:1rem;color:var(--navy);margin:0 0 8px}.skill p{font-size:.9rem;color:var(--muted);margin:0}
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.project-card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .2s,box-shadow .2s}.project-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(20,36,58,.09)}.project-visual{height:245px;background:#e8eef4;position:relative;overflow:hidden}.project-image{width:100%;height:100%;object-fit:cover;display:block}.project-tag{position:absolute;left:14px;bottom:14px;background:rgba(20,36,58,.88);color:white;padding:6px 10px;border-radius:30px;font-size:.68rem;letter-spacing:.08em;font-weight:800}.project-copy{padding:22px}.project-copy .eyebrow{font-size:.67rem;color:var(--blue);margin:0 0 8px}.project-copy h3{font-size:1.25rem;color:var(--navy);margin:0}.project-copy h4{font-size:.9rem;font-weight:600;color:#536477;margin:3px 0 10px}.project-copy>p:last-child{color:var(--muted);font-size:.91rem;margin:0}.visual-placeholder{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#6c8297;background:linear-gradient(145deg,#eaf1f7,#dbe5ef);gap:6px}.visual-placeholder span{font-size:.72rem;font-weight:800;letter-spacing:.15em}.visual-placeholder small{font-size:.8rem}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}figure{margin:0;background:white;border:1px solid var(--line);padding:10px;border-radius:14px}.gallery-image{width:100%;height:270px;object-fit:contain;background:#eef2f6;border-radius:8px;display:block}figcaption{padding:10px 4px 2px;color:var(--muted);font-size:.85rem}
+.edu{display:grid;grid-template-columns:160px 1fr;gap:18px;padding:19px 0;border-bottom:1px solid var(--line)}.edu time{color:var(--blue);font-weight:800;font-size:.9rem}.edu h3{margin:0;color:var(--navy);font-size:1.05rem}.edu p{margin:4px 0 0;color:var(--muted)}
+.contact{background:var(--navy);color:white;border-radius:20px;padding:40px}.contact h2{color:white}.contact p{color:#d3deea;max-width:650px}.contact a{color:#a9cbea;text-decoration:underline;text-underline-offset:4px}
+footer{padding:25px 0;color:#738092;font-size:.82rem;text-align:center}
+@media(max-width:760px){.hero{padding:70px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-note{max-width:500px}.skills-grid{grid-template-columns:1fr 1fr}.projects-grid,.gallery{grid-template-columns:1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}nav.open{display:flex}.menu{display:block}.edu{grid-template-columns:1fr;gap:4px}.gallery-image{height:auto;max-height:400px}}
+@media(max-width:480px){.skills-grid{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}.project-visual{height:205px}.contact{padding:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">ASHLY <span>NM.</span></a><button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#designs">Design Work</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="kicker">PORTFOLIO / INFORMATION TECHNOLOGY</div><h1>Hi, I'm <span>Ashly Nicle</span> Mamites.</h1><p>BSIT student and aspiring IT professional interested in UI/UX design, software quality assurance, system development, and creating practical digital experiences.</p><div class="actions"><a class="btn" href="#projects">Explore my work ↗</a><a class="btn outline" href="#contact">Get in touch</a></div></div><aside class="hero-note"><strong>Design-minded. Detail-oriented. Always learning.</strong><p>I enjoy turning ideas into clear, useful interfaces and supporting projects through testing and documentation.</p></aside></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">01 / INTRODUCTION</div><h2>About me</h2><p class="lead">Building thoughtful digital experiences through design, testing, and technology.</p></div><div class="about-grid"><div class="panel"><p>I am a Bachelor of Science in Information Technology student at Cebu Technological University – Argao Campus. My academic projects have given me opportunities to work on interface design, front-end development, software quality assurance, and technical documentation. I value collaboration, continuous learning, and creating solutions that are easy to understand and use.</p></div><div class="facts"><div class="fact"><b>UI/UX Design</b><span>Wireframes and interface design</span></div><div class="fact"><b>Quality Assurance</b><span>Testing and test documentation</span></div><div class="fact"><b>Technical Writing</b><span>Clear project documentation</span></div><div class="fact"><b>Web Development</b><span>HTML and CSS fundamentals</span></div></div></div></div></section>
+<section id="skills" style="background:#eaf0f5"><div class="wrap"><div class="section-head"><div class="eyebrow">02 / TOOLKIT</div><h2>Technical skills</h2><p class="lead">Skills and areas of practice developed through coursework and project experience.</p></div><div class="skills-grid">
+<div class="skill"><h3>UI/UX & Interface Design</h3><p>Figma, wireframing, prototyping, layout design, user-focused interfaces.</p></div>
+<div class="skill"><h3>Software Quality Assurance</h3><p>Software testing, test case development, User Acceptance Testing (UAT), test result documentation.</p></div>
+<div class="skill"><h3>System Analysis & Documentation</h3><p>System requirements, technical writing, process and project documentation.</p></div>
+<div class="skill"><h3>Web Development</h3><p>HTML, CSS, basic front-end development.</p></div>
+<div class="skill"><h3>Database Management</h3><p>Basic database knowledge and data organization.</p></div>
+<div class="skill"><h3>IT Support & Analytics</h3><p>Computer fundamentals, basic troubleshooting, data analytics.</p></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">03 / SELECTED WORK</div><h2>Academic projects</h2><p class="lead">A selection of academic and solo projects, with my role and contribution in each.</p></div><div class="projects-grid">
+      <article class="project-card">
+        <div class="project-visual"><div class="visual-placeholder"><span>PROJECT PREVIEW</span><small>Image not available</small></div><span class="project-tag">WEB SYSTEM</span></div>
+        <div class="project-copy">
+          <p class="eyebrow">Front-end development and UI/UX design.</p>
+          <h3>TrackBack</h3>
+          <h4>Lost and Found System for CTU–Argao Campus</h4>
+          <p>Designed and developed user-facing interfaces for a campus lost-and-found platform that helps organize lost-item reports and claims.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-visual"><img class="project-image" src="assets/attendify.webp" alt="Attendify" loading="lazy"><span class="project-tag">MOBILE APP DESIGN</span></div>
+        <div class="project-copy">
+          <p class="eyebrow">UI/UX Design and Software Quality Assurance (SQA).</p>
+          <h3>Attendify</h3>
+          <h4>Digital Attendance Management System</h4>
+          <p>Contributed to the interface design and software quality assurance of a digital platform designed to simplify event registration and attendance tracking.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-visual"><div class="visual-placeholder"><span>PROJECT PREVIEW</span><small>Image not available</small></div><span class="project-tag">CAPSTONE PROJECT</span></div>
+        <div class="project-copy">
+          <p class="eyebrow">Software Quality Assurance and Technical Writing.</p>
+          <h3>CTU–AC Supply Management System</h3>
+          <h4>Supply Management System</h4>
+          <p>Worked on software testing, quality-related documentation, and technical writing for a supply management system supporting campus supply processes.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-visual"><img class="project-image" src="assets/isla-kiosk.webp" alt="Isla" loading="lazy"><span class="project-tag">KIOSK UI/UX</span></div>
+        <div class="project-copy">
+          <p class="eyebrow">UI/UX design and front-end development.</p>
+          <h3>Isla</h3>
+          <h4>Kiosk Ordering System</h4>
+          <p>Helped shape the kiosk experience, from the welcome and account screens to the menu and ordering interface.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-visual"><img class="project-image" src="assets/alumni-system.webp" alt="CTU Alumni Management System" loading="lazy"><span class="project-tag">SOLO PROJECT</span></div>
+        <div class="project-copy">
+          <p class="eyebrow">Solo Project.</p>
+          <h3>CTU Alumni Management System</h3>
+          <h4>Alumni Tracking Website</h4>
+          <p>Developed a website concept for CTU–Argao Campus alumni tracking, with an introductory page focused on keeping graduates connected with the campus.</p>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-visual"><div class="visual-placeholder"><span>PROJECT PREVIEW</span><small>Image not available</small></div><span class="project-tag">SOLO PROJECT</span></div>
+        <div class="project-copy">
+          <p class="eyebrow">Solo Project.</p>
+          <h3>Issy Cosmetics</h3>
+          <h4>Website and Ordering System</h4>
+          <p>A solo website and ordering-system project focused on presenting cosmetic products and supporting a straightforward online ordering experience.</p>
+        </div>
+      </article></div></div></section>
+<section id="designs" style="background:#eaf0f5"><div class="wrap"><div class="section-head"><div class="eyebrow">04 / CREATIVE WORK</div><h2>Graphics & design work</h2><p class="lead">Selected posters, layouts, and web visuals created for academic and organizational activities.</p></div><div class="gallery"><figure><img class="gallery-image" src="assets/cyber-days-poster.webp" alt="Cyber Days 2025 countdown poster" loading="lazy"><figcaption>Cyber Days 2025 countdown poster</figcaption></figure>
+<figure><img class="gallery-image" src="assets/si-officers-poster.webp" alt="BSIT SI++ officers layout" loading="lazy"><figcaption>BSIT SI++ officers layout</figcaption></figure>
+<figure><img class="gallery-image" src="assets/midterm-schedule.webp" alt="Midterm schedule graphic" loading="lazy"><figcaption>Midterm schedule graphic</figcaption></figure>
+<figure><img class="gallery-image" src="assets/vmgo-website.webp" alt="CTU VMGO website design" loading="lazy"><figcaption>CTU VMGO website design</figcaption></figure></div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div class="eyebrow">05 / BACKGROUND</div><h2>Education</h2></div><div class="panel"><div class="edu"><time>2023 – Present</time><div><h3>Cebu Technological University – Argao Campus</h3><p>Bachelor of Science in Information Technology</p></div></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div class="eyebrow">06 / CONNECT</div><h2>Let's connect.</h2><p>Interested in learning more about my academic projects, design work, or OJT opportunities? Feel free to reach out.</p><p>Email: <a href="mailto:niclemamites@gmail.com">niclemamites@gmail.com</a></p><p>GitHub: <a href="https://github.com/setimam" target="_blank" rel="noreferrer">github.com/setimam ↗</a></p></div></div></section>
+</main><footer>© 2026 Ashly Nicle Mamites · Personal Portfolio</footer>
+</body></html>
